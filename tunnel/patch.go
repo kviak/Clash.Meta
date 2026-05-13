@@ -28,6 +28,10 @@ func UpdateAllProxies(proxies map[string]C.Proxy, providers map[string]P.ProxyPr
 	allProxies = allProxiesTemp
 }
 
+func ProxiesWithProviders() map[string]C.Proxy {
+	return proxiesWithProviders()
+}
+
 func proxiesWithProviders() map[string]C.Proxy {
 	ap := make(map[string]C.Proxy)
 	for name, proxy := range Proxies() {
